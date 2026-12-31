@@ -198,6 +198,14 @@
       LinkedIn
     </a>
     {{ end }}
+    {{ with .Site.Params.mastodon }}
+    <a href="{{ . }}" target="_blank" rel="me noopener noreferrer" class="contact-link">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 3h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7l-5 5V5a2 2 0 0 1 2-2zm3 7v2h2v-2zm4 0v2h2v-2zm4 0v2h2v-2z"/>
+      </svg>
+      Mastodon
+    </a>
+    {{ end }}
   </div>
 </section>
 

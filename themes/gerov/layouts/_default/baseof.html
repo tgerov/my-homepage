@@ -40,7 +40,7 @@
     <li><a href="{{ "/" | relURL }}#contact">contact</a></li>
     {{ end }}
     <li><a href="{{ "/posts/" | relURL }}">posts</a></li>
-    <li><a rel="me" href="https://unixspace.org/@tsvetan">Mastodon</a></li>
+    {{ with .Site.Params.mastodon }}<li><a rel="me" href="{{ . }}">Mastodon</a></li>{{ end }}
   </ul>
 </nav>
 
