@@ -22,8 +22,8 @@ hugo
 - `static/` — Static assets served at root
 - `assets/` — Assets processed by Hugo Pipes
 - `data/` — YAML/JSON/TOML data files
-- `themes/` — Hugo theme (git submodule)
+- `themes/gerov/` — Custom Hugo theme maintained in this repository
 - `hugo.toml` — Site configuration
 
-Theme files are overridden by placing equivalents under `layouts/` or `static/`. Do not edit `themes/` directly.
+Edit `themes/gerov/` directly to maintain the site's theme.
 
